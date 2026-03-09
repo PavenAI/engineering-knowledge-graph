@@ -1,0 +1,78 @@
+Plasma Heating Methods for Fusion Devices
+
+1. Overview of Plasma Heating
+
+Achieving fusion-relevant plasma temperatures (10-20 keV, corresponding to 100-200 million degrees Celsius) requires powerful external heating systems. No material container can withstand such temperatures; instead, the plasma is confined by magnetic fields and heated by injecting energy through electromagnetic waves or energetic particle beams.
+
+The total heating power required depends on the device size, magnetic field strength, and target plasma parameters. Wendelstein 7-X has a total installed heating power of approximately 25 MW, while ITER will require up to 73 MW of external heating to reach its performance targets.
+
+2. Electron Cyclotron Resonance Heating (ECRH)
+
+ECRH is the primary heating method for stellarators, including Wendelstein 7-X. It uses high-power microwave beams at the electron cyclotron frequency to transfer energy directly to the plasma electrons.
+
+Principle: Electrons in a magnetic field gyrate around field lines at the cyclotron frequency, which is proportional to the magnetic field strength. When microwave radiation at this frequency is injected into the plasma, it is resonantly absorbed by the electrons, heating them efficiently.
+
+W7-X ECRH System:
+- Ten 140 GHz gyrotrons, each producing up to 1 MW of continuous wave power
+- Total ECRH power: 10 MW (continuous) with plans for extension
+- Second harmonic heating at 2.5 Tesla magnetic field
+- Quasi-optical transmission system for beam delivery
+
+Advantages of ECRH:
+- Localized power deposition: the heating profile can be controlled by adjusting the launch angle
+- Current drive capability: asymmetric ECRH launch can drive localized plasma currents (ECCD)
+- No plasma-facing antenna structures required
+- Compatible with steady-state operation
+
+3. Neutral Beam Injection (NBI)
+
+NBI heats the plasma by injecting beams of energetic neutral atoms that penetrate the magnetic field, become ionized inside the plasma, and transfer their energy through Coulomb collisions with plasma particles.
+
+W7-X NBI System:
+- Two neutral beam injectors using hydrogen or deuterium
+- Beam energy: 55 keV
+- Total NBI power: approximately 7 MW
+- Pulse duration: up to 10 seconds (limited by beam dump thermal capacity)
+
+ITER NBI System:
+- Two heating neutral beam injectors
+- Beam energy: 1 MeV (using negative ion sources)
+- Total NBI power: 33 MW
+- One diagnostic neutral beam at 100 keV
+
+Advantages of NBI:
+- Heats ions directly (important for achieving high ion temperatures)
+- Provides plasma rotation (stabilizing effect)
+- Can be used for current drive
+- Produces fast ions that simulate fusion alpha particles
+
+4. Ion Cyclotron Resonance Heating (ICRH)
+
+ICRH uses radiofrequency waves in the 25-55 MHz range to heat ions at their cyclotron frequency. The waves are launched from antennas positioned near the plasma edge.
+
+Heating Scenarios:
+- Minority heating: a small concentration of a minority ion species (e.g., hydrogen in a deuterium plasma) absorbs the wave energy efficiently
+- Second harmonic heating: direct heating of the majority species at twice the cyclotron frequency
+- Mode conversion heating: conversion of the fast wave to shorter wavelength modes that are absorbed by electrons
+
+ICRH is widely used in tokamaks (ITER will have 20 MW of ICRH power) but has been less commonly employed in stellarators due to the complexity of wave propagation in three-dimensional magnetic fields.
+
+5. Alpha Particle Heating in Burning Plasmas
+
+In a deuterium-tritium fusion reactor, 20% of the fusion energy is carried by 3.5 MeV alpha particles that are born in the plasma core. These alpha particles must be well confined to transfer their energy to the bulk plasma through collisional slowing down.
+
+Alpha particle confinement is a critical challenge for stellarators because the non-axisymmetric magnetic field can cause rapid drift orbit losses. Optimization of the magnetic field geometry through quasi-symmetry or quasi-isodynamicity concepts aims to ensure that alpha particle orbits remain within the plasma, maximizing the self-heating of the burning plasma.
+
+The transition to a self-sustaining burning plasma, where alpha particle heating dominates over external heating, is a key milestone on the path to fusion energy. This condition, known as ignition, requires that the product of plasma density, temperature, and confinement time exceeds a critical threshold defined by the Lawson criterion.
+
+6. Heating System Integration
+
+The integration of multiple heating systems in a fusion device requires careful coordination:
+
+Power Balance: The total heating power must be balanced against the energy loss rate to maintain the target plasma temperature.
+
+Profile Control: Different heating methods deposit power at different locations in the plasma. Combining ECRH (electron heating, localized) with NBI (ion heating, more distributed) allows optimization of the temperature and density profiles.
+
+Current Drive: In devices that require plasma current (tokamaks) or need to control the current profile (stellarators managing bootstrap current), heating systems can provide non-inductive current drive.
+
+The development of high-power, long-pulse heating systems remains an active area of fusion technology research, with particular focus on increasing the reliability and efficiency of gyrotrons and neutral beam injectors for reactor applications.

@@ -1,0 +1,61 @@
+Divertor Concepts for Stellarator Fusion Devices
+
+1. The Role of the Divertor
+
+The divertor is one of the most critical components of a magnetic confinement fusion device. Its primary functions are:
+
+Power Exhaust: Removing the alpha particle heating power and auxiliary heating power from the plasma through controlled plasma-surface interactions.
+
+Particle Control: Pumping out helium ash produced by fusion reactions and controlling the plasma density through neutral particle recycling.
+
+Impurity Screening: Preventing impurity atoms sputtered from the wall from reaching the core plasma, where they would radiate energy and degrade confinement.
+
+In a fusion reactor producing 3 GW of thermal power, the divertor must handle heat fluxes of 10-20 MW/m^2 on the target plates, requiring advanced materials and cooling technologies.
+
+2. Island Divertor Concept
+
+Wendelstein 7-X employs an island divertor concept that exploits the natural magnetic island structure at the plasma edge. The rotational transform at the edge of W7-X crosses the 5/5 rational value, creating a chain of five magnetic islands that define the boundary between the confined plasma and the scrape-off layer.
+
+Key features of the W7-X island divertor:
+
+Target Plates: Ten graphite divertor target plates are positioned in the island structure to intercept the plasma exhaust. The targets are designed to handle steady-state heat loads of up to 10 MW/m^2.
+
+Pumping Gaps: Neutral gas pumping is achieved through gaps in the divertor structure, allowing helium removal and density control.
+
+Control Coils: Five control coils behind the divertor targets allow fine adjustment of the island size and position, providing real-time control of the power exhaust pattern.
+
+3. Experimental Results
+
+W7-X has demonstrated successful island divertor operation with several important achievements:
+
+Detached Divertor Operation: By increasing the plasma density and injecting impurities (typically nitrogen), the divertor plasma can be detached from the target plates. In detached operation, the heat flux to the targets is dramatically reduced through volumetric radiation, achieving target temperatures compatible with long-pulse operation.
+
+Impurity Screening: The island divertor has demonstrated effective impurity screening, with impurity concentrations in the core plasma remaining low even during impurity injection experiments.
+
+Long-Pulse Demonstration: Divertor operation has been sustained for plasma pulses lasting up to 8 minutes, demonstrating the compatibility of the island divertor with steady-state operation.
+
+Heat Flux Distribution: Infrared camera measurements have confirmed that the heat flux distribution on the divertor targets matches the predictions from three-dimensional field line tracing calculations.
+
+4. Comparison with Tokamak Divertors
+
+Tokamak divertors exploit the poloidal field null (X-point) created by the plasma current to define the scrape-off layer geometry. The axisymmetric tokamak divertor has been extensively studied and optimized over decades of research.
+
+Key differences between stellarator and tokamak divertors:
+
+Geometry: Tokamak divertors are axisymmetric, while stellarator divertors follow the three-dimensional magnetic field structure. This makes stellarator divertor design and analysis more complex but also provides additional control parameters.
+
+Steady-State Compatibility: Stellarator divertors are inherently compatible with steady-state operation, while tokamak divertors must handle transient heat loads from edge-localized modes (ELMs) that can damage the target surfaces.
+
+5. Reactor Divertor Challenges
+
+For a stellarator fusion reactor, the divertor faces several challenges:
+
+Heat Flux Handling: The peak heat flux in a reactor divertor may exceed 20 MW/m^2, requiring advanced cooling concepts such as high-pressure helium cooling or liquid metal targets.
+
+Material Selection: Tungsten is the leading candidate for divertor target material due to its high melting point, low sputtering yield, and resistance to neutron damage.
+
+Neutron Damage: In a fusion reactor, the divertor components will be exposed to intense neutron irradiation, requiring materials that maintain their mechanical properties under irradiation.
+
+Tritium Retention: Minimizing tritium retention in the divertor materials is important for fuel economy and nuclear safety.
+
+The development of reactor-compatible divertor solutions is one of the key challenges on the path to stellarator fusion power plants, requiring advances in materials science, thermal hydraulics, and plasma-surface interaction physics.
